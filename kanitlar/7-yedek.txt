@@ -1,4 +1,4 @@
 total 4.0K
--rw-r--r-- 1 ensar ensar 450 Dec  8 21:39 kulup-2026-12-08.tar.gz
+-rw-r--r-- 1 ensar ensar 451 Dec  8 21:54 kulup-2026-12-08.tar.gz
 srv/kulup/
 srv/kulup/index.html
